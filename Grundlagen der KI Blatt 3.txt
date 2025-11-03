@@ -1,0 +1,75 @@
+Aufgabe 1 Games Minimax und alpha-beta-Pruning
+
+Aufgabe 1.1:
+
+Wenn man den Baum von unten nach oben und links nach rechts durch geht, kommt folgendes raus:
+
+B = 3
+C = 1
+D = 1
+A = 3
+
+Somit bekommt Max den besten weg durch B.
+
+
+Aufgabe 1.2
+
+Das Pruning kommt 2 mal vor, einmal bei C weil C nie besser als 1 wird und wir bei B 3 haben als Max bisher. Darauf folgt dann auch D, welches auch nie besser als 1 wird, somit auch hier Pruning.
+
+Die Werte von α und β:
+
+A: α: -unendlich -> 3
+B: β: + unendlich -> 8 -> 7 -> 3
+C: (a=3) E prüft β: + unendlich -> 9 -> 1 : Pruning bei C
+D: (a=3) β: + unedlich -> 2 -> 1 : Pruning bei D
+
+Aufgabe 1.3:
+
+Man kann eine Kleinigkeit abändern, bei D kann man die Zaheln tauschen, dass man 1,2,3 also reihen folge hat. So werden 2 und 3 gepruned.
+
+Aufgabe 2: Python Datei liegt in Github für (2.1 und 2.2)
+
+Aufgabe 2.3: Man beide codes, einmal mit und einmal ohne Alpha-Beta-Pruning durchlaufen und einen Zähler einabuen. Nachdem ich das geamcht habe, habe ich gesehen, wie groß der unterschied ist. Ohne den Alghorithmus hat der Computer fast 3 mal mehr Knoten berechnen müssen.
+
+Aufgabe 3:
+
+Die Png dazu liegt auf GitHub, aber grundsätzlich kann man durch die verinefachung, vorallem im Code sich einiges sparen. Das austauschen von Min und MAX durch ein Vorzeichen ist die Lösung.
+
+
+Aufgabe 4: 6 Besipielzustände:
+
+	Spielzustand		Bewertung		Begründung
+
+1	O gewinnt eine Reihe	+ unendlich oder + 1	Sieg für O
+
+2	X gewinnt eine Reihe	- unendlich oder -1 	Niederlage für O
+
+3	Unentschieden		O			Kein Sieger
+
+4	Fast Gewonnen		Reihe ist fast fertig	Gute Chancen für O
+
+5	Gleichstand		O			gleich stark
+
+6	X fast fertig		schlcht			schlechte Chancen für O
+
+
+Fazit: Eine Evaluierungsfunktion kann sinnvoll seiehn, sobald ein Spiel zu aufwenid ist bzw es zu viele Mögliche ausgänge gibt. Dabei bringt das schätzen der Situation dann dennoch einen Vorteil, anstatt nichts zu tun.
+
+Aufgabe 5:
+
+Am ende Meiner Notation bekomme ich als Ergebnis : (6,1,2) raus. Die png liegt in Github
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
